@@ -1,3 +1,12 @@
+---
+title: PDF PPT Image Merger
+emoji: 📚
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_file: app.py
+pinned: true
+---
 # 📚 Notes Merger
 
 > Merge PDFs, PowerPoint files, and images into one clean PDF — with a simple drag-and-drop web UI powered by Streamlit.
